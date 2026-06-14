@@ -733,11 +733,11 @@
   \vspace{\acvSectionContentTopSkip}
   \vspace{-2.0mm}
   \begin{center}
-    \setlength\tabcolsep{1ex}
+    \setlength\tabcolsep{0pt}
     \setlength{\extrarowheight}{0pt}
-    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} r L{\textwidth * \real{0.9}}}
+    \begin{tabular}{@{} R{\textwidth * \real{0.30}}@{\hspace{2ex}} L{\textwidth * \real{0.66}} @{}}
 }{%
-    \end{tabular*}
+    \end{tabular}
   \end{center}
 }
 % Define a line of cv information(skill)
