@@ -1,40 +1,42 @@
 \ifdefined\TechLead
-  \overview{Liderazgo técnico y arquitectura de sistemas distribuidos en banca y plataformas B2B. Responsabilidad sobre el diseño y la evolución de microservicios para ClearBank, con desarrollo en C\# y .NET y coordinación de entregas entre equipos de ingeniería.}
+  \overview{Liderazgo técnico y arquitectura de sistemas distribuidos en banca y plataformas B2B. Diseño y evolución de microservicios para ClearBank, con desarrollo en C\# y coordinación de despliegues e incidentes entre equipos de ingeniería.}
 \else
-  \overview{Especialista en diseño y desarrollo de sistemas distribuidos con C\# y .NET en Azure. Responsabilidad técnica sobre microservicios bancarios para ClearBank y liderazgo de integraciones críticas en una plataforma B2B de alto volumen.}
+  \overview{Especialista en desarrollo y operación de microservicios .NET en Azure para ClearBank. Experiencia en modernización de sistemas bancarios, diseño de API y arquitecturas orientadas a eventos para plataformas B2B de alto volumen.}
 \fi
 
 \heading{Experiencia profesional}
 \job{Wizeline}{Software Engineer III (SWE3)}{Septiembre 2025 – actualidad\sepmark Proyecto para ClearBank}
 \ifdefined\TechLead
-  \cvfocus{Responsabilidad técnica integral sobre un dominio de microservicios bancarios en Azure}, desde las decisiones de arquitectura hasta la estabilidad de los servicios en producción.
+  \cvfocus{Responsabilidad técnica integral sobre el diseño y la evolución de un dominio de microservicios en Azure}, desde la arquitectura de integración hasta la estabilidad en producción.
   \contextpara
-  Diseño e implementación de microservicios en C\# y .NET. Definición de la arquitectura de integración entre sistemas, con especial atención a la compatibilidad de las API y al desacoplamiento de servicios mediante mensajería asíncrona.
+  Diseño de integraciones entre microservicios e implementación en C\#. La arquitectura combina API REST para operaciones que requieren respuesta inmediata y mensajería asíncrona con Azure Service Bus para desacoplar procesos.
   \contextpara
-  Modernización del backend mediante migraciones entre versiones de .NET, adopción progresiva de AKS e integración de OpenTelemetry (OTel) para la observabilidad distribuida.
+  \cvfocus{Coordinación de despliegues entre equipos} durante las actualizaciones de .NET y la migración progresiva a Azure Kubernetes Service (AKS). Planificación de cambios de infraestructura con Terraform, validación en preproducción y estrategias de reversión.
   \contextpara
-  \cvfocus{Coordinación técnica de despliegues e incidentes entre equipos de ingeniería}, desde la planificación de cambios hasta el análisis de causa raíz y la definición de medidas correctivas.
+  Integración de OpenTelemetry (OTel) para la observabilidad distribuida. Coordinación de la respuesta a incidentes entre equipos, desde el diagnóstico hasta el análisis de causa raíz y la definición de medidas correctivas.
 \else
-  \cvfocus{Diseño y desarrollo de microservicios bancarios en C\# y ASP.NET Core}, con responsabilidad técnica sobre la evolución de un dominio de servicios en Azure y su estabilidad en producción.
+  \cvfocus{Diseño y desarrollo de microservicios bancarios en Azure}, con responsabilidad sobre la evolución de los servicios y su estabilidad en producción. Implementación de API REST con C\# y ASP.NET Core y de flujos asíncronos con Azure Service Bus.
   \contextpara
-  Definición de los patrones de integración entre servicios mediante API REST y mensajería asíncrona con Azure Service Bus. Integración de OpenTelemetry (OTel) para la observabilidad y el diagnóstico de incidentes en sistemas distribuidos.
+  Modernización del backend mediante migraciones entre versiones de .NET con especial atención a la compatibilidad de las API. Adopción progresiva de Azure Kubernetes Service (AKS), con infraestructura definida en Terraform y despliegues estandarizados mediante Helm.
   \contextpara
-  Modernización del backend mediante migraciones entre versiones de .NET y adopción progresiva de Azure Kubernetes Service (AKS), con infraestructura definida en Terraform y despliegues estandarizados mediante Helm.
+  Automatización de entregas en Azure DevOps con planes de reversión y validación mediante telemetría.
   \contextpara
-  \cvfocus{Coordinación de despliegues y respuesta a incidentes entre equipos}, con participación en las guardias de producción. Automatización de entregas en Azure DevOps con estrategias de reversión y validación mediante telemetría.
+  \cvfocus{Diagnóstico de incidentes en sistemas distribuidos} durante las guardias de producción. Integración de OpenTelemetry (OTel) y correlación de trazas entre servicios para identificar el origen de los fallos y coordinar su resolución con otros equipos.
 \fi
 
 \job{Servantrip}{Full Stack Developer}{Julio 2024 – agosto 2025\sepmark Avilés, en remoto}
-\cvfocus{Liderazgo técnico de integraciones críticas con API de terceros} y orquestación de servicios distribuidos para una plataforma B2B que procesaba más de 5~millones de transacciones diarias.
-\contextpara
 \ifdefined\TechLead
-  Participación en las decisiones de arquitectura del backend y desarrollo de microservicios en .NET~8 bajo un modelo orientado a eventos con Azure Service Bus y CQRS.
+  \cvfocus{Liderazgo técnico de integraciones críticas con API de terceros} y participación en las decisiones de arquitectura de una plataforma B2B que procesaba más de 5~millones de transacciones diarias.
+  \contextpara
+  Orquestación de servicios distribuidos y desarrollo en .NET~8 de una arquitectura orientada a eventos con Azure Service Bus y CQRS.
   \contextpara
   Coordinación de despliegues y resolución de incidentes entre equipos, con responsabilidad directa sobre la automatización de entregas en Azure DevOps para AKS y Azure Container Instances.
 \else
-  Diseño e implementación de una arquitectura orientada a eventos con microservicios en .NET~8, mensajería mediante Azure Service Bus y separación de lecturas y escrituras con CQRS.
+  \cvfocus{Diseño y desarrollo de microservicios en .NET~8} para una plataforma B2B que procesaba más de 5~millones de transacciones diarias. Comunicación por eventos mediante Azure Service Bus y separación de lecturas y escrituras con CQRS.
   \contextpara
-  Automatización de despliegues de contenedores en Azure DevOps y análisis del rendimiento de los servicios en producción mediante telemetría distribuida.
+  Liderazgo técnico de integraciones críticas con API de terceros y orquestación de servicios distribuidos.
+  \contextpara
+  Automatización del despliegue de contenedores en Azure DevOps y diagnóstico de problemas de rendimiento en producción mediante telemetría distribuida.
 \fi
 
 \job{CyC}{Full Stack Developer}{Noviembre 2023 – julio 2024\sepmark Pamplona, en remoto}
@@ -62,29 +64,35 @@ Desarrollo del backend en C\# y gestión de bases de datos SQL para el sistema s
 
 \heading{Competencias técnicas}
 \ifdefined\TechLead
-  \detail{Arquitectura}{Sistemas distribuidos, microservicios, API REST, mensajería asíncrona y CQRS.}
+  \detail{Arquitectura}{Sistemas distribuidos, integración por eventos, API REST, mensajería y CQRS.}
   \detail{Desarrollo}{C\#, .NET, ASP.NET Core, Entity Framework Core, SQL Server y Azure Service Bus.}
-  \detail{Entrega y operación}{Azure DevOps, AKS, Docker, Helm, Terraform y Application Insights.}
+  \detail{Entrega y operación}{Azure DevOps, AKS, Helm, Terraform, OpenTelemetry y Application Insights.}
 \else
   \detail{Backend}{C\#, .NET 8, ASP.NET Core, Entity Framework Core, API REST y pruebas de integración.}
   \detail{Datos y mensajería}{SQL Server, PostgreSQL, Azure Service Bus y CQRS.}
-  \detail{Producción}{Azure, AKS, Docker, Helm, Terraform, Azure DevOps y Application Insights.}
+  \detail{Producción}{AKS, Docker, Helm, Terraform, Azure DevOps, OpenTelemetry y Application Insights.}
 \fi
 
 \heading{Proyectos personales}
 \detail{Desarrollador independiente}{2023 – actualidad}
 \contextpara
-\cvfocus{Rocky.} Arquitectura distribuida para el control y la telemetría de un robot doméstico mediante una API en .NET y un agente en Python desplegados en contenedores.
-\contextpara
-\cvfocus{Plataforma de facturación.} Diseño y desarrollo de una aplicación SaaS multicliente con extracción automática de datos mediante OCR y un portal web para la gestión de facturas.
-\contextpara
 \ifdefined\TechLead
+  \cvfocus{Rocky.} Arquitectura distribuida de control y telemetría para un robot doméstico, con una API en .NET y un agente en Python desplegados en contenedores.
+  \contextpara
+  \cvfocus{Laboratorio de infraestructura.} Operación de un clúster K3s de alta disponibilidad con despliegues gestionados mediante GitOps, Argo~CD, Helm y Kustomize.
+  \contextpara
   \cvfocus{Hermes.} Adaptación de un agente de IA multicanal para integrar memoria, herramientas y automatizaciones con servicios alojados en infraestructura propia.
+  \contextpara
+  \cvfocus{Plataforma de facturación.} Diseño e implementación de una solución SaaS multicliente con un portal web y servicios de extracción de datos de facturas mediante OCR.
 \else
+  \cvfocus{Plataforma de facturación.} Desarrollo del backend de una aplicación SaaS multicliente para la extracción de datos mediante OCR y la gestión de facturas desde un portal web.
+  \contextpara
+  \cvfocus{Rocky.} Desarrollo de una API en .NET integrada con un agente en Python para el control y la telemetría de un robot doméstico.
+  \contextpara
   \cvfocus{Servicios JVM.} Desarrollo de API en Java y Kotlin con Spring Boot, pruebas automatizadas y despliegue en contenedores Docker.
+  \contextpara
+  \cvfocus{Laboratorio de infraestructura.} Despliegue de servicios en un clúster K3s de alta disponibilidad mediante GitOps, Argo~CD, Helm y Kustomize.
 \fi
-\contextpara
-\cvfocus{Laboratorio de infraestructura.} Operación de un clúster K3s de alta disponibilidad con despliegues gestionados mediante GitOps, Argo~CD, Helm y Kustomize.
 
 \heading{Formación e idiomas}
 \detail{Universidad de Oviedo}{Estudios de grado en Ingeniería Informática del Software}

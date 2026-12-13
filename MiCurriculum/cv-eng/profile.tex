@@ -1,40 +1,40 @@
 \ifdefined\TechLead
-  \overview{Technical leadership and distributed systems architecture across banking and B2B platforms. Ownership of microservice design and development for ClearBank, combining hands-on C\# and .NET engineering with cross-team delivery.}
+  \overview{Hands-on technical leadership in banking and B2B software. Service architecture and C\# development for ClearBank, with responsibility for coordinating production releases and incident response across engineering teams.}
 \else
-  \overview{Backend engineer specialising in the design and development of distributed systems with C\# and .NET on Azure. Technical ownership of banking microservices for ClearBank and leadership of critical integrations for a high-volume B2B platform.}
+  \overview{Backend engineer specialising in distributed systems with C\# and ASP.NET Core on Azure. Technical ownership of .NET microservices for ClearBank and experience building event-driven integrations for a high-volume B2B platform.}
 \fi
 
 \heading{Professional experience}
 \job{Wizeline}{Software Engineer III (SWE3)}{September 2025 – present\sepmark Client engagement with ClearBank}
 \ifdefined\TechLead
-  \cvfocus{End-to-end technical ownership of a ClearBank service domain on Azure}, from architectural decisions through to the reliability of its banking microservices in production.
+  \cvfocus{Technical ownership of a ClearBank service domain}, from the design and evolution of its .NET microservices to their reliability in production on Azure.
   \contextpara
-  Design and implementation of microservices in C\# and .NET. Architectural decisions on API compatibility and where to decouple services through asynchronous messaging.
+  Integration design and implementation in C\#, using REST for operations that need an immediate response and Azure Service Bus to decouple asynchronous workflows.
   \contextpara
-  Modernisation of the domain's technology stack through .NET upgrades, a phased migration to Azure Kubernetes Service (AKS) and integration of OpenTelemetry (OTel) for observability across services.
+  \cvfocus{Cross-team release planning} for .NET upgrades and the phased migration to Azure Kubernetes Service (AKS). Risk management through API compatibility checks, reviews of infrastructure changes in Terraform, staging validation and rollback plans.
   \contextpara
-  \cvfocus{Cross-team coordination of production releases and incident response}, from rollout and rollback planning through to root cause analysis and corrective actions.
+  Coordination of incident response across service teams, from diagnosis to root cause analysis and corrective action. Integration of OpenTelemetry (OTel) for visibility across service boundaries.
 \else
-  \cvfocus{Design and development of banking microservices in C\# and ASP.NET Core}, with technical ownership of a service domain on Azure and responsibility for production reliability.
+  \cvfocus{Design and development of banking microservices in C\# and ASP.NET Core.} Technical ownership of a service domain on Azure, including the evolution of its REST APIs and asynchronous processing via Azure Service Bus.
   \contextpara
-  Integration architecture for REST APIs and asynchronous messaging via Azure Service Bus. Adoption of OpenTelemetry (OTel) for distributed observability and incident diagnosis across services.
+  .NET upgrades with a focus on API compatibility. Phased migration to Azure Kubernetes Service (AKS), with standardised deployments via Helm and infrastructure defined in Terraform.
   \contextpara
-  Backend modernisation through .NET upgrades and a phased migration to Azure Kubernetes Service (AKS), with infrastructure defined in Terraform and standardised Helm deployments.
-  \contextpara
-  \cvfocus{Cross-team coordination of releases and incident response}, including on-call support. Deployment automation in Azure DevOps with rollback strategies and telemetry-based production checks.
+  \cvfocus{Production reliability and on-call support.} Automated releases in Azure DevOps with rollback plans and post-deployment checks. OpenTelemetry (OTel) instrumentation and analysis of distributed traces in Application Insights to isolate failures across services.
 \fi
 
 \job{Servantrip}{Full Stack Developer}{July 2024 – August 2025\sepmark Avilés, remote}
-\cvfocus{Technical leadership of critical third-party API integrations} and service orchestration for a B2B platform that processed more than 5~million transactions per day.
-\contextpara
 \ifdefined\TechLead
-  Shared responsibility for backend architecture decisions, with hands-on development of event-driven .NET~8 microservices using Azure Service Bus and CQRS.
+  \cvfocus{Technical leadership of critical third-party API integrations} for a B2B platform that processed more than 5~million transactions per day.
   \contextpara
-  Release automation for AKS and Azure Container Instances through Azure DevOps, alongside coordination of deployments and incident response across teams.
+  Shared responsibility for service orchestration and architecture decisions. Hands-on development of event-driven .NET~8 services with Azure Service Bus and CQRS.
+  \contextpara
+  Coordination of releases and incident response across teams, backed by automated deployments to AKS and Azure Container Instances through Azure DevOps.
 \else
-  Design and implementation of an event-driven architecture using .NET~8 microservices, Azure Service Bus for messaging and CQRS to separate reads from writes.
+  \cvfocus{Design and development of event-driven .NET~8 microservices} for a B2B platform that processed more than 5~million transactions per day.
   \contextpara
-  Container deployment automation in Azure DevOps and analysis of service performance in production using distributed telemetry.
+  Technical leadership of third-party API integrations. The backend used Azure Service Bus to exchange events between services and CQRS to separate reads from writes.
+  \contextpara
+  Automated Docker deployments through Azure DevOps and performance analysis in production using distributed telemetry and service health checks.
 \fi
 
 \job{CyC}{Full Stack Developer}{November 2023 – July 2024\sepmark Pamplona, remote}
@@ -42,9 +42,9 @@ C\# backend development and SQL database management for Navarre's public healthc
 
 \job{Clarcat}{Full Stack Developer}{June 2022 – October 2023\sepmark Gijón}
 \ifdefined\TechLead
-  Architecture and development of a cloud-native .NET platform on Azure for industrial parks in the metals sector. Cross-departmental coordination of continuous integration, with automated testing and deployments through Azure DevOps.
+  Architecture and implementation of a cloud-native .NET platform for industrial parks in the metals sector. Technical coordination across departments to automate testing and delivery in Azure DevOps.
 \else
-  Architecture and development of a .NET microservices platform for industrial parks in the metals sector, with infrastructure provisioned through Terraform and automated Docker deployments to Azure Container Instances.
+  Development of .NET microservices for industrial parks in the metals sector. Automated deployment of Docker containers to Azure Container Instances, with infrastructure provisioned through Terraform.
 \fi
 
 \continuedprofile
@@ -64,27 +64,33 @@ C\# backend development and SQL database management for Navarre's public healthc
 \ifdefined\TechLead
   \detail{Architecture}{Distributed systems, microservices, REST APIs, asynchronous messaging and CQRS.}
   \detail{Development}{C\#, .NET, ASP.NET Core, Entity Framework Core, SQL Server and Azure Service Bus.}
-  \detail{Delivery and operations}{Azure DevOps, AKS, Docker, Helm, Terraform and Application Insights.}
+  \detail{Operations}{Azure DevOps, AKS, Helm, Terraform, OpenTelemetry and Application Insights.}
 \else
   \detail{Backend}{C\#, .NET 8, ASP.NET Core, Entity Framework Core, REST APIs and integration testing.}
   \detail{Data and messaging}{SQL Server, PostgreSQL, Azure Service Bus and CQRS.}
-  \detail{Production}{Azure, AKS, Docker, Helm, Terraform, Azure DevOps and Application Insights.}
+  \detail{Production}{AKS, Docker, Helm, Terraform, Azure DevOps, OpenTelemetry and Application Insights.}
 \fi
 
 \heading{Personal projects}
 \detail{Independent developer}{2023 – present}
 \contextpara
-\cvfocus{Rocky.} Distributed control and telemetry platform for a home robot, with a containerised .NET API and Python agent.
-\contextpara
-\cvfocus{Invoicing platform.} Design and development of a multi-tenant SaaS application for invoice management, with automated data extraction via OCR and a web portal.
-\contextpara
 \ifdefined\TechLead
+  \cvfocus{Rocky.} Design of a distributed control and telemetry platform for a home robot, with a .NET API and a Python agent deployed in containers.
+  \contextpara
+  \cvfocus{Home lab.} Highly available K3s cluster managed via GitOps with Argo~CD, Helm and Kustomize.
+  \contextpara
   \cvfocus{Hermes.} Customisation of a multichannel AI agent to integrate memory, tools and automation with self-hosted services.
+  \contextpara
+  \cvfocus{Invoicing platform.} Multi-tenant SaaS architecture integrating a web portal with backend services for automated invoice processing using OCR.
 \else
-  \cvfocus{JVM services.} Java and Kotlin APIs built with Spring Boot, with automated tests and deployments in Docker containers.
+  \cvfocus{Invoicing platform.} Backend services for a multi-tenant application that extracts invoice data using OCR and makes it available through a web portal.
+  \contextpara
+  \cvfocus{Rocky.} Containerised .NET API and Python agent for remote control and telemetry of a home robot.
+  \contextpara
+  \cvfocus{JVM services.} Spring Boot APIs in Java and Kotlin, with automated tests and Docker deployments.
+  \contextpara
+  \cvfocus{Home lab.} Highly available K3s cluster with GitOps deployments via Argo~CD, Helm and Kustomize.
 \fi
-\contextpara
-\cvfocus{Home lab.} Highly available K3s cluster managed via GitOps with Argo~CD, Helm and Kustomize.
 
 \heading{Education and languages}
 \detail{University of Oviedo}{Undergraduate studies in Software Engineering}
