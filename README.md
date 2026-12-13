@@ -1,3 +1,26 @@
+# Alejandro Iglesias Calvo
+
+[Technical training · DataCamp and AWS](Certifications/README.md) · [LaTeX sources](MiCurriculum/)
+
+## Engineering CVs
+
+Run `make cv-variants` from the repository root with GNU Make and XeLaTeX installed.
+The four A4 drafts go to `.temp/review/`. The build keeps its working files in
+`.temp/cv-variants/` and leaves the existing CVs, résumés and cover letters in place.
+
+| Profile | Spanish | English |
+| --- | --- | --- |
+| Senior Backend Engineer | `Alejandro-Iglesias-Calvo-cv.pdf` | `Alejandro-Iglesias-Calvo-cv-eng.pdf` |
+| Tech Lead / Software Architect | `Alejandro-Iglesias-Calvo-cv-lead.pdf` | `Alejandro-Iglesias-Calvo-cv-lead-eng.pdf` |
+
+The backend drafts keep the original filenames. The lead variants add `-lead`
+before the language suffix. Both profiles share the
+[layout and contact details](MiCurriculum/cv-layout.tex). Edit the
+[Spanish](MiCurriculum/cv/profile.tex) or [English](MiCurriculum/cv-eng/profile.tex)
+profile to update the text. The `TechLead` flag selects the leadership version.
+
+---
+
 <h1 align="center">
   <a href="https://github.com/posquit0/Awesome-CV" title="AwesomeCV Documentation">
     <img alt="AwesomeCV" src="https://github.com/posquit0/Awesome-CV/raw/master/icon.png" width="200px" height="200px" />

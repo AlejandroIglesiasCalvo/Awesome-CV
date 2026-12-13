@@ -305,6 +305,7 @@
 % Defines writer's linked-in (optional)
 % Usage: \linkedin{<linked-in-nick>}
 \newcommand*{\linkedin}[1]{\def\@linkedin{#1}}
+\newcommand*{\linkedinurl}[1]{\def\@linkedinurl{#1}}
 
 % Defines writer's orcid (optional)
 % Usage: \orcid{<orcid-num>}
@@ -535,7 +536,9 @@
         {}%
         {%
           \ifbool{isstart}{\setbool{isstart}{false}}{\acvHeaderSocialSep}%
-          \href{https://www.linkedin.com/in/\@linkedin}{\faLinkedin\acvHeaderIconSep\@linkedin}%
+          \ifthenelse{\isundefined{\@linkedinurl}}%
+            {\href{https://www.linkedin.com/in/\@linkedin}{\faLinkedin\acvHeaderIconSep\@linkedin}}%
+            {\href{https://www.linkedin.com/in/\@linkedinurl}{\faLinkedin\acvHeaderIconSep\@linkedin}}%
         }%
       \ifthenelse{\isundefined{\@orcid}}%
         {}%

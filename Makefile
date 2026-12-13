@@ -1,4 +1,4 @@
-.PHONY: all clean spanish english
+.PHONY: all clean spanish english cv-variants
 
 # Output directory for PDFs
 OUTPUT_DIR = CVs
@@ -26,6 +26,24 @@ CV_SRCS_EN = $(shell find $(CV_DIR)/cv-eng -name '*.tex')
 
 # Common compiler flags
 XELATEX_FLAGS = -interaction=nonstopmode -file-line-error -output-directory
+
+# Keep drafts away from the original CVs and from the legacy build targets.
+CV_NAMES = $(addprefix Alejandro-Iglesias-Calvo-,cv cv-eng cv-lead cv-lead-eng)
+VARIANT_BUILD = $(CURDIR)/$(TEMP_DIR)/cv-variants
+REVIEW_DIR = $(CURDIR)/$(TEMP_DIR)/review
+
+cv-variants:
+	@mkdir -p "$(VARIANT_BUILD)" "$(REVIEW_DIR)"
+	@set -e; cd "$(CV_DIR)"; \
+	for name in $(CV_NAMES); do \
+		echo "Compiling $$name.tex"; \
+		$(CC) -no-shell-escape -halt-on-error -file-line-error -interaction=batchmode \
+			-output-directory="$(VARIANT_BUILD)" "$$name.tex" || \
+			{ tail -n 25 "$(VARIANT_BUILD)/$$name.log"; exit 1; }; \
+	done
+	@for name in $(CV_NAMES); do \
+		cp "$(VARIANT_BUILD)/$$name.pdf" "$(REVIEW_DIR)/" || exit 1; \
+	done
 
 # Spanish version rules
 $(OUTPUT_DIR)/resume.pdf: $(CV_DIR)/resume.tex $(CV_SRCS_ES) | $(OUTPUT_DIR)

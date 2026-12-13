@@ -1,0 +1,72 @@
+% Common to the four engineering CVs. Keep each entry in source order for
+% text extraction. Other Awesome CV documents continue to use the class styles.
+\geometry{left=18mm,right=18mm,top=17mm,bottom=17mm,footskip=8mm}
+\newcommand{\profile}[2]{\ifdefined\TechLead #2\else #1\fi}
+\definecolor{ink}{HTML}{142D42}
+\definecolor{copy}{HTML}{253B4A}
+\definecolor{muted}{HTML}{485F70}
+\definecolor{rulegray}{HTML}{B6C7CD}
+\definecolor{accent}{HTML}{006964}
+\ifdefined\TechLead
+  \definecolor{accent}{HTML}{295DA0}
+\fi
+\newfontface\semibold{SourceSansPro-Semibold.otf}
+\XeTeXgenerateactualtext=1
+\pagestyle{empty}
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{0pt}
+\newcommand{\sepmark}{\enspace{\color{muted}·}\enspace}
+
+\name{Alejandro}{Iglesias Calvo}
+\mobile{+34 717 719 965}
+\email{alejandroiglesiascalvo@hotmail.com}
+\homepage{alejandroiglesiascalvo.github.io}
+\github{AlejandroIglesiasCalvo}
+\linkedinurl{alejandro-iglesias-calvo}
+
+\makeatletter
+\newcommand{\catalogue}[1]{%
+  \href{https://github.com/\@github/Awesome-CV/tree/master/Certifications}%
+  {\textcolor{accent}{\semibold #1}}}
+\newcommand{\profileheader}{%
+  \hypersetup{pdfauthor={\@firstname\space\@lastname},pdftitle={\@firstname\space\@lastname\space – \@position}}%
+  \raggedright\color{copy}\fontsize{11.4}{15.0}\selectfont
+  {\fontsize{29}{31}\selectfont\bfseries\color{ink}\@firstname\space\@lastname\par}
+  \vspace{2pt}
+  {\fontsize{16}{19}\selectfont\semibold\color{accent}\@position\par}
+  \vspace{6pt}
+  {\fontsize{10.3}{14.0}\selectfont
+    \@address\sepmark\href{\@teluri}{\@mobile}\sepmark\href{mailto:\@email}{\@email}\par
+    \color{accent}\fontsize{9.9}{14}\selectfont
+    \href{https://www.linkedin.com/in/\@linkedinurl/}{\mbox{linkedin.com/in/\@linkedinurl}}\sepmark
+    \href{https://github.com/\@github}{github.com/\@github}\sepmark
+    \href{https://\@homepage/}{\@homepage}\par}
+  \vspace{9pt}{\color{accent}\hrule height 1pt}\vspace{9pt}}
+\newcommand{\continuedprofile}{%
+  \newpage
+  {\fontsize{12}{15}\selectfont\semibold\color{ink}\@firstname\space\@lastname\sepmark
+   \color{accent}\@position\par}
+  \vspace{7pt}{\color{accent}\hrule height 1pt}}
+\makeatother
+
+\newcommand{\overview}[1]{%
+  {\fontsize{11.9}{16.3}\selectfont\color{ink}#1\par}}
+\newcommand{\cvfocus}[1]{{\semibold\color{ink}#1}}
+\newcommand{\contextpara}{\par\addvspace{5pt}}
+\newcommand{\heading}[1]{%
+  \par\addvspace{14pt}
+  {\fontsize{14}{17}\selectfont\bfseries\color{accent}#1\hspace{9pt}%
+   \textcolor{rulegray}{\leaders\hrule height 3.8pt depth -3.2pt\hfill}\kern0pt\par}
+  \nobreak\vspace{5pt}}
+\newcommand{\job}[3]{%
+  \par\addvspace{14pt}
+  {\fontsize{12.7}{15.5}\selectfont\color{ink}\textbf{#1}\sepmark{\semibold #2}\par}
+  \nobreak{\fontsize{10.5}{13}\selectfont\color{muted}#3\par}
+  \nobreak\vspace{5pt}}
+\newcommand{\earlier}[4]{%
+  \par\addvspace{8pt}
+  {\fontsize{11.9}{14.5}\selectfont\color{ink}\textbf{#1}\sepmark{\semibold #2}\par}
+  \nobreak{\fontsize{10.5}{13}\selectfont\color{muted}#3\par}
+  \nobreak\vspace{1.5pt}#4\par}
+\newcommand{\detail}[2]{%
+  \par\addvspace{4pt}{\semibold\color{ink}#1}\sepmark #2\par}
