@@ -1,0 +1,64 @@
+% Public CV. Keep the text in reading order and the links visible in print.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=18mm,top=16mm,bottom=16mm]{geometry}
+\usepackage{fontspec,xcolor}
+\definecolor{navy}{HTML}{102D47}
+\definecolor{body}{HTML}{233B4B}
+\definecolor{teal}{HTML}{006660}
+\definecolor{muted}{HTML}{486171}
+\definecolor{rule}{HTML}{ADCBCB}
+\usepackage[unicode,colorlinks,urlcolor=teal,bookmarks=false]{hyperref}
+\setmainfont{SourceSansPro-Regular.otf}[BoldFont=SourceSansPro-Bold.otf]
+\newfontface\semibold{SourceSansPro-Semibold.otf}[BoldFont=SourceSansPro-Semibold.otf]
+\XeTeXgenerateactualtext=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\newcommand{\myname}{Alejandro Iglesias Calvo}
+\newcommand{\rooturl}{https://alejandroiglesiascalvo.github.io}
+\newcommand{\github}{https://github.com/AlejandroIglesiasCalvo}
+\newcommand{\emphasis}[1]{{\semibold\color{navy}#1}}
+\newcommand{\divider}{\enspace{\color{muted}·}\enspace}
+\newcommand{\link}[2]{{\semibold\href{#1}{#2}}}
+\newcommand{\portfolio}[1]{\link{\rooturl#1}{alejandroiglesiascalvo.github.io#1}}
+\newcommand{\profiles}[1]{%
+  \portfolio{#1}\par
+  \link{https://www.linkedin.com/in/alejandro-iglesias-calvo/}{linkedin.com/in/alejandro-iglesias-calvo}\divider
+  \link{\github}{github.com/AlejandroIglesiasCalvo}\par}
+\newcommand{\training}[1]{\link{\github/Awesome-CV/tree/master/Certifications}{#1}}
+\newcommand{\barweb}{\link{https://barplayadeporcia.es/}{Bar Playa de Porcía}}
+\newcommand{\qdamos}{\link{https://qdamos.net/}{Qdamos}}
+
+\newcommand{\startcv}[2]{%
+  \raggedright\raggedbottom\color{body}\fontsize{11.6}{14.6}\selectfont
+  {\bfseries\color{navy}\fontsize{29}{32}\selectfont\myname\par}
+  \vspace{2pt}
+  {\semibold\color{teal}\fontsize{16}{19}\selectfont\role\divider\specialty\par}
+  \vspace{6pt}
+  {\fontsize{10.8}{15}\selectfont #1\divider\profiles{#2}\par}
+  \vspace{9pt}{\color{teal}\hrule height 1.15pt}\vspace{10pt}}
+\newcommand{\continuation}{%
+  \newpage\setlength{\jobskip}{8pt}
+  {\semibold\fontsize{12}{15}\selectfont\color{navy}\myname\hfill
+   \color{teal}\role\par}
+  \vspace{6pt}{\color{teal}\hrule height 1.15pt}}
+\newcommand{\summary}[1]{{\fontsize{12.2}{16}\selectfont\color{navy}#1\par}}
+\newcommand{\heading}[1]{%
+  \par\vspace{13pt}
+  {\bfseries\fontsize{14.5}{17}\selectfont\color{teal}#1\hspace{9pt}%
+    \textcolor{rule}{\leaders\hrule height 4pt depth -3.4pt\hfill}\kern0pt\par}
+  \nobreak\vspace{2pt}}
+\newlength{\jobskip}
+\setlength{\jobskip}{12pt}
+\newcommand{\job}[3]{%
+  \par\vspace{\jobskip}
+  {\fontsize{12.4}{15}\selectfont\color{navy}\textbf{#1}\divider{\semibold #2}%
+    \hfill\mbox{\fontsize{10.7}{13}\selectfont\color{muted}#3}\par}
+  \nobreak\vspace{3pt}}
+\newcommand{\point}[1]{%
+  \par\addvspace{5pt}%
+  {\hangindent=12pt\hangafter=1\makebox[12pt][l]{\color{teal}\textbullet}#1\par}}
+\newcommand{\skill}[2]{\par\addvspace{3pt}\emphasis{#1}\divider#2\par}
+\newcommand{\project}[2]{%
+  \par\vspace{8pt}{\color{navy}\bfseries\fontsize{12.3}{15}\selectfont #1\par}
+  \nobreak\vspace{2pt}#2\par}

@@ -2,7 +2,27 @@
 
 [Technical training · DataCamp and AWS](Certifications/README.md) · [LaTeX sources](MiCurriculum/)
 
-## Engineering CVs
+## Senior software engineer
+
+[Currículum en español](CVs/es/Alejandro-Iglesias-Calvo-CV.pdf) · [English CV](CVs/en/Alejandro-Iglesias-Calvo-CV.pdf)
+
+I build distributed systems for banking and travel. My [portfolio](https://alejandroiglesiascalvo.github.io/en/)
+also covers applied AI, cloud infrastructure and robotics. [Ver en español](https://alejandroiglesiascalvo.github.io/).
+
+### Build the public editions
+
+Run `make public-cv` at the repository root with GNU Make, XeLaTeX, Python 3.9+
+and Poppler utilities installed. The [sources](MiCurriculum/general/) use
+`fontspec`, `geometry`, `xcolor`, `hyperref` and the Source Sans Pro OpenType fonts
+from TeX Live. Edit `es.tex` or `en.tex` for text and `layout.tex` for typography.
+
+The build runs XeLaTeX twice per language in `.temp/general/`. It verifies page
+count, A4 dimensions, text margins, section headings, fonts and link destinations
+before copying both PDFs to `CVs/es/` and `CVs/en/`. It fixes the build date for
+repeatable output with the same toolchain. Set `SOURCE_DATE_EPOCH` to a Unix
+timestamp to change the date for a new edition.
+
+## Earlier engineering templates
 
 Run `make cv-variants` from the repository root with GNU Make and XeLaTeX installed.
 The four A4 drafts go to `.temp/review/`. The build keeps its working files in

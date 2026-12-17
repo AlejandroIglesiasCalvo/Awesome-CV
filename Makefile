@@ -1,4 +1,4 @@
-.PHONY: all clean spanish english cv-variants
+.PHONY: all clean spanish english cv-variants public-cv
 
 # Output directory for PDFs
 OUTPUT_DIR = CVs
@@ -26,6 +26,25 @@ CV_SRCS_EN = $(shell find $(CV_DIR)/cv-eng -name '*.tex')
 
 # Common compiler flags
 XELATEX_FLAGS = -interaction=nonstopmode -file-line-error -output-directory
+
+# Reproducible public edition. The timestamp is 2026-12-17 00:00 UTC.
+PUBLIC_BUILD = $(TEMP_DIR)/general
+public-cv:
+	@mkdir -p "$(PUBLIC_BUILD)"
+	@set -e; cd "$(CV_DIR)/general"; \
+	export TZ=UTC SOURCE_DATE_EPOCH="$${SOURCE_DATE_EPOCH:-1797465600}"; \
+	for lang in es en; do \
+		for pass in 1 2; do \
+			$(CC) -no-shell-escape -halt-on-error -file-line-error -interaction=batchmode \
+				-output-directory="../../$(PUBLIC_BUILD)" "$$lang.tex" || \
+				{ tail -n 25 "../../$(PUBLIC_BUILD)/$$lang.log"; exit 1; }; \
+		done; \
+	done
+	@python3 "$(CV_DIR)/general/check.py" "$(PUBLIC_BUILD)"
+	@set -e; for lang in es en; do \
+		mkdir -p "$(OUTPUT_DIR)/$$lang"; \
+		cp "$(PUBLIC_BUILD)/$$lang.pdf" "$(OUTPUT_DIR)/$$lang/Alejandro-Iglesias-Calvo-CV.pdf"; \
+	done
 
 # Keep drafts away from the original CVs and from the legacy build targets.
 CV_NAMES = $(addprefix Alejandro-Iglesias-Calvo-,cv cv-eng cv-lead cv-lead-eng)

@@ -1,0 +1,66 @@
+%!TEX TS-program = xelatex
+\input{layout.tex}
+\newcommand{\role}{Ingeniero sénior de software}
+\newcommand{\specialty}{Sistemas distribuidos e IA aplicada}
+\hypersetup{pdflang={es-ES},pdfauthor={\myname},pdftitle={\myname\space — \role}}
+\begin{document}
+\startcv{Oviedo, España}{/}
+\summary{Diseño y opero servicios bancarios para ClearBank. En Servantrip lideré la integración de proveedores en una plataforma de viajes que procesaba \emphasis{más de 5 millones de transacciones diarias}. He dirigido equipos de hasta cuatro personas y coordinado dos equipos de ingeniería a la vez. También creé y operé una plataforma de facturación con IA generativa para clientes de pago.}
+
+\heading{Competencias técnicas}
+\skill{Desarrollo}{C\#, .NET, ASP.NET Core, Python, TypeScript, React, SQL Server y PostgreSQL.}
+\skill{Plataforma}{Azure, Kubernetes, Docker, Terraform, Helm, Argo CD, CI/CD y OpenTelemetry.}
+\skill{IA aplicada}{OpenAI, LLM, agentes de IA y generación aumentada por recuperación (RAG).}
+
+\heading{Experiencia profesional}
+\job{Wizeline}{Software Engineer III · Proyecto para ClearBank}{Sep 2025 – actualidad}
+\point{Diseño microservicios de pagos y Open Banking en un entorno regulado. Trabajo con clientes y otros equipos para definir el contrato de las API y coordinar cambios entre servicios.}
+\point{Desarrollo API REST en C\# para las operaciones que exigen una respuesta inmediata. Uso Azure Service Bus para desacoplar los procesos que pueden ejecutarse de forma asíncrona.}
+\point{Instrumenté los servicios con OpenTelemetry para seguir una petición de extremo a extremo. Participo en guardias rotativas 24×7 y coordino el diagnóstico y la recuperación del servicio.}
+\point{Coordiné actualizaciones de .NET y la migración a Azure Kubernetes Service (AKS). Automaticé despliegues con Azure DevOps y definí las verificaciones y los pasos de reversión.}
+
+\job{Servantrip}{Full Stack Developer}{Jul 2024 – ago 2025}
+\point{Lideré la integración de API de terceros en esta startup de viajes B2B. Normalicé datos y traducciones de distintos proveedores para ofrecer un formato común a las aplicaciones cliente.}
+\point{Desarrollé microservicios en .NET 8 que intercambiaban eventos mediante Azure Service Bus. Separé las consultas de las operaciones de escritura con el patrón CQRS.}
+\point{Automaticé el despliegue de contenedores Docker en Azure DevOps y utilicé trazas distribuidas para localizar problemas de rendimiento en producción.}
+
+\job{CyC}{Full Stack Developer}{Nov 2023 – jul 2024}
+Desarrollé servicios en C\# y gestioné bases de datos SQL para el sistema sanitario de Navarra. Trabajé con equipos multidisciplinares para probar la integración entre aplicaciones.
+
+\job{Clarcat}{Full Stack Developer}{Jun 2022 – oct 2023}
+Diseñé microservicios .NET para parques industriales del sector metalúrgico. Definí la infraestructura en Terraform y automaticé las pruebas y el despliegue en Azure Container Instances.
+
+\continuation
+\heading{Productos y proyectos propios}
+\job{Desarrollador independiente}{Ingeniería de software e IA aplicada}{2023 – actualidad}
+\project{Facturación SaaS con IA generativa}{
+Desarrollé y operé una plataforma para varias empresas con Next.js, FastAPI, .NET y Supabase. Integré suscripciones de Stripe con validación de firmas y control de eventos duplicados. Para recuperar campos que el OCR dejaba en blanco, incorporé OpenAI Codex y contrasté sus propuestas con una segunda lectura del documento.}
+
+\project{OmniRoute y agentes de IA}{
+Amplié una pasarela compatible con OpenAI para comprimir respuestas de herramientas de forma reversible. En una prueba reduje el volumen estimado de 13.612 a 10.702 tokens (\emphasis{21,38\,\%}). Medí latencia p95 y consumo de tokens. Integré Hermes con OpenViking para recuperar contexto por perfil y verifiqué los resultados de las tareas distribuidas.}
+
+\project{Kubernetes y automatización documental}{
+Mantengo un clúster K3s de alta disponibilidad y gestiono los despliegues con GitOps, Argo CD, Helm y Kustomize. Creé ObsidianDaemon, un servicio .NET con \emphasis{diez módulos} que planifica tareas, sincroniza documentos e integra Ollama y Whisper. Lo monitorizo con OpenTelemetry y OpenObserve.}
+
+\project{Rocky · Robótica y sistemas distribuidos}{
+Conecté una API .NET con un agente Python para controlar un robot a distancia. Combiné mapas LiDAR con telemetría de batería del ESP32. Añadí controles que rechazan las órdenes de movimiento si se pierde la señal o la batería alcanza un nivel crítico.}
+
+\job{\barweb}{Full Stack Developer}{Abr 2022 – actualidad}
+Desarrollé la web con Astro y TypeScript y automaticé la validación de las rutas indexables.
+\skill{\qdamos}{Desarrollé una web en React con cartas, eventos y acceso por código QR.}
+
+\heading{Experiencia anterior}
+\job{Babel}{Ingeniero de datos · Power BI}{Dic 2021 – ene 2022}
+Automaticé informes en Power BI al combinar datos locales y de Azure mediante Power Query.
+\job{SOGETI para HP}{Programador júnior de C++}{Feb 2021 – dic 2021}
+Desarrollé bibliotecas en C++ y software en Tcl para impresoras industriales y textiles.
+\job{ASAC}{Administrador de sistemas en prácticas}{Feb 2021 – mar 2021}
+Mantuve servidores y documenté procedimientos en un centro de datos Tier III.
+\job{Universidad de Oviedo}{Becario de servicios informáticos}{Sep 2019 – jul 2021}
+Mantuve equipos informáticos y desplegué imágenes de disco en la universidad.
+
+\heading{Formación e idiomas}
+\skill{Universidad de Oviedo}{Estudios de grado en Ingeniería Informática del Software.}
+\skill{DataCamp y AWS}{Agentes de IA, MCP y desarrollo con IA. \training{Ver los 30 certificados de formación}.}
+\skill{Idiomas}{Español nativo, inglés B2 (Cambridge English First) e italiano básico.}
+\end{document}
